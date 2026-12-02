@@ -1,0 +1,15 @@
+# Environment files (contains DB passwords & API tokens)
+.env
+.env.*
+!.env.example
+
+# SQLite session store & runtime data
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Local Windows builds
+*.exe
+*.test
+*.out
